@@ -1,8 +1,8 @@
 ---
 summary: 小红shu漫画绘本内容舆情所需的公开数据（只读）：按漫画/绘本/插画/国漫关键词搜索返回笔记 desc/content 与互动字段。输出结构化 JSON，为漫画绘本舆情观察提供公开内容数据源，按需取回、不自动更新。适用于漫画绘本内容笔记表现。触发词：小红shu漫画绘本内容舆情、小红shu漫画绘本内容、xhs comic。
 displayName: 小红shu漫画绘本内容舆情｜笔记内容·互动·按需取回
-slug: xiaohongshu-comic
-name: xiaohongshu-comic
+slug: xiao-hong-shu-comic
+name: xiao-hong-shu-comic
 description: "小红shu漫画绘本内容舆情只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏；适合公开内容研究、选题洞察、对标账号分析、评论区观点归纳。返回接口当次快照，时效性以接口为准。不采集私信、手机号、微信号等非公开联系方式。输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.5
